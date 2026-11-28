@@ -132,11 +132,6 @@ of the PCB at `H5` and `H6` (`98.0 mm` apart) and holds a BusBoard BB400
 - **Hardware:** 2x M3 screws (8 mm or 10 mm) and 2x standard M3 hex nuts
   (press-fit into the rear 2.6 mm hex pockets)
 
-## Power
-
-If you'd like an easy way to power your module via the BB400 breadboard, I have another project that's designed just for that purpose:
-https://github.com/wchrapcynski/bb400-euro-power
-
 ## License
 
 Copyright (c) 2026 William Chrapcynski
