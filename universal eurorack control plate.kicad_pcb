@@ -6043,42 +6043,6 @@
 		(layer "Edge.Cuts")
 		(uuid "5d0def43-fc34-4889-88c9-9d667509e1b1")
 	)
-	(gr_text "2.2k"
-		(at 107.4 70.2 0)
-		(layer "B.SilkS")
-		(uuid "47e3980e-1485-4b07-b27e-5b7c40795285")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify bottom mirror)
-		)
-	)
-	(gr_text "8HP Eurorack Proto Panel v0.1\n(c) 2026 William Chrapcynski\nCC BY-NC-SA 4.0\n\n  \n\n  "
-		(at 120 68.5 0)
-		(layer "B.SilkS")
-		(uuid "3da97555-2205-4629-8978-c7c1d7522cf1")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify bottom mirror)
-		)
-	)
-	(gr_text "2.2k"
-		(at 132.9 70.2 0)
-		(layer "B.SilkS")
-		(uuid "6e190823-8b5c-43bc-bf0c-3942f0e67ecf")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify bottom mirror)
-		)
-	)
 	(gr_text "A"
 		(at 112.3 110.3 0)
 		(layer "B.SilkS")
@@ -6307,6 +6271,18 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "2.2k"
+		(at 107.4 70.2 0)
+		(layer "B.SilkS")
+		(uuid "47e3980e-1485-4b07-b27e-5b7c40795285")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom mirror)
+		)
+	)
 	(gr_text "1"
 		(at 109.9 90.4 0)
 		(layer "B.SilkS")
@@ -6347,6 +6323,18 @@
 		(at 117.7 90.4 0)
 		(layer "B.SilkS")
 		(uuid "cb23ba2a-9160-45fd-9a16-58d59f69f4cb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom mirror)
+		)
+	)
+	(gr_text "8HP Eurorack Proto Panel v0.1\n(c) 2026 William Chrapcynski\nCC BY-NC-SA 4.0\n\n  \n\n  "
+		(at 120 68.5 0)
+		(layer "B.SilkS")
+		(uuid "3da97555-2205-4629-8978-c7c1d7522cf1")
 		(effects
 			(font
 				(size 1 1)
@@ -6407,6 +6395,18 @@
 		(at 130.3 90.4 0)
 		(layer "B.SilkS")
 		(uuid "45807558-9a0c-498b-a0e2-d42d6d1bd096")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom mirror)
+		)
+	)
+	(gr_text "2.2k"
+		(at 132.9 70.2 0)
+		(layer "B.SilkS")
+		(uuid "6e190823-8b5c-43bc-bf0c-3942f0e67ecf")
 		(effects
 			(font
 				(size 1 1)
