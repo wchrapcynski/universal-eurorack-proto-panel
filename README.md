@@ -105,6 +105,10 @@ back of the board.
 - Can be ordered directly from OSH Park by uploading the `.kicad_pcb` file, or
   fabricated anywhere using standard Gerber + drill exports
 
+---
+
+<img width="1171" height="848" alt="image" src="https://github.com/user-attachments/assets/3109258d-65a4-4a39-900c-9c19b3f7e3e1" />
+
 ## 3D-Printed BB400 Breadboard Sled
 
 The repository includes a perpendicular breadboard sled that bolts to the back
