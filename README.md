@@ -126,9 +126,12 @@ of the PCB at `H5` and `H6` (`98.0 mm` apart) and holds a BusBoard BB400
   mounting tabs)
 - **Clearances:** 5 mm front recess between the two tabs clears `R1` and rear
   solder joints; 65 mm depth leaves room for `J5` jumper wires while fitting
-  inside shallow cases (tested against a 70 mm deep Apache 2800 Eurorack case)
+  inside shallow cases (tested against a 70 mm deep Apache 2800 Eurorack case).
+  Not enough clearance for a headers on the back of the PCB. It's best to solder
+  jumper wires directly to the board.
 - **Orientation:** Print flat on the build plate (tabs pointing up), **no
-  supports required**
+  supports required**, though, you may need it for the overhangs depending on
+  the printer.
 - **Hardware:** 2x M3 screws (8 mm or 10 mm) and 2x standard M3 hex nuts
   (press-fit into the rear 2.6 mm hex pockets)
 
