@@ -6,7 +6,8 @@ An open-hardware, all-in-one 8HP Eurorack front-panel PCB designed for
 solderless breadboard synth prototyping. Front-panel controls (pots, jacks,
 switch, button, and LEDs) mount directly to the front of the PCB and break out
 to labeled 2.54 mm (0.1 in) female headers on the back for quick jumper-wire
-connections to a BusBoard BB400 breadboard.
+connections to a BusBoard BB400 breadboard. The is not enough clearance for a headers 
+on the back of the PCB. It's best to solder jumper wires directly to the board.
 
 Designed as the companion panel to the
 [BB400 Eurorack Power Breakout](https://github.com/wchrapcynski/bb400-euro-power).
@@ -107,7 +108,7 @@ back of the board.
 
 ---
 
-<img width="1171" height="848" alt="image" src="https://github.com/user-attachments/assets/3109258d-65a4-4a39-900c-9c19b3f7e3e1" />
+<img width="1075" height="808" alt="image" src="https://github.com/user-attachments/assets/6965c75e-d7bc-4926-820e-2069c7a23d4b" />
 
 ## 3D-Printed BB400 Breadboard Sled
 
@@ -126,9 +127,10 @@ of the PCB at `H5` and `H6` (`98.0 mm` apart) and holds a BusBoard BB400
   mounting tabs)
 - **Clearances:** 5 mm front recess between the two tabs clears `R1` and rear
   solder joints; 65 mm depth leaves room for `J5` jumper wires while fitting
-  inside shallow cases (tested against a 70 mm deep Apache 2800 Eurorack case)
+  inside shallow cases (tested against a 70 mm deep Apache 2800 Eurorack case).
 - **Orientation:** Print flat on the build plate (tabs pointing up), **no
-  supports required**
+  supports required**, though, you may need it for the overhangs depending on
+  the printer.
 - **Hardware:** 2x M3 screws (8 mm or 10 mm) and 2x standard M3 hex nuts
   (press-fit into the rear 2.6 mm hex pockets)
 
