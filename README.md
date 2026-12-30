@@ -107,7 +107,7 @@ back of the board.
 
 ---
 
-<img width="1171" height="848" alt="image" src="https://github.com/user-attachments/assets/3109258d-65a4-4a39-900c-9c19b3f7e3e1" />
+<img width="1075" height="808" alt="image" src="https://github.com/user-attachments/assets/6965c75e-d7bc-4926-820e-2069c7a23d4b" />
 
 ## 3D-Printed BB400 Breadboard Sled
 
