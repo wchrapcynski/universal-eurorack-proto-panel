@@ -1,6 +1,6 @@
 # 8HP Eurorack Proto Panel
 
-<img width="479" height="1204" alt="image" src="https://github.com/user-attachments/assets/c199c8fb-db54-4207-841b-4cbba9bbc50f" />
+<img width="257" height="787" alt="image" src="https://github.com/user-attachments/assets/d4d43770-5e7e-4811-8ead-233acd03be42" />
 
 An open-hardware, all-in-one 8HP Eurorack front-panel PCB designed for
 solderless breadboard synth prototyping. Front-panel controls (pots, jacks,
