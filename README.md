@@ -7,7 +7,7 @@ solderless breadboard synth prototyping. Front-panel controls (pots, jacks,
 switch, button, and LEDs) mount directly to the front of the PCB and break out
 to labeled 2.54 mm (0.1 in) female headers on the back for quick jumper-wire
 connections to a BusBoard BB400 breadboard. The is not enough clearance for a headers 
-on the back of the PCB. It's best to solder jumper wires directly to the board.
+on the back of the PCB. It's best to solder 22 AWG solid core jumper wires directly to the board.
 
 Designed as the companion panel to the
 [BB400 Eurorack Power Breakout](https://github.com/wchrapcynski/bb400-euro-power).
